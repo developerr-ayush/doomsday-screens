@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Best Avengers: Doomsday Screen in Your City | Noice Flix</title>
+<meta name="description" content="Noice Flix picks for where to watch Avengers: Doomsday, city by city and area by area.">
+<meta property="og:title" content="Best Avengers: Doomsday screen in your city">
+<meta property="og:description" content="Noice Flix picks, city by city and area by area.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#110C09;--card:#1C1511;--line:#33281F;--cream:#F6EBDD;--mute:#B7A793;--yellow:#FCC343;--gold:#E5B366}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--cream);font:400 16px/1.5 Manrope,system-ui,sans-serif;padding-bottom:48px}
+.wrap{max-width:640px;margin:0 auto;padding:0 16px}
+header{padding:32px 0 16px}
+.kicker{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.14em;text-transform:uppercase}
+h1{font:400 clamp(40px,12vw,64px)/.95 "Bebas Neue",Impact,sans-serif;margin-top:8px}
+h1 span{display:inline-block;background:var(--yellow);color:var(--bg);line-height:1;padding:.06em .14em 0;margin-top:.1em}
+header p{color:var(--mute);margin-top:12px}
+.search{position:sticky;top:0;background:var(--bg);padding:12px 0;z-index:2}
+input{width:100%;background:var(--card);border:1px solid var(--line);border-radius:12px;color:var(--cream);font:600 16px Manrope,system-ui,sans-serif;padding:14px 16px}
+input:focus,a:focus-visible{outline:2px solid var(--yellow);outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+.chips::-webkit-scrollbar{display:none}
+.chips a{flex:none;border:1px solid var(--line);border-radius:999px;color:var(--cream);text-decoration:none;font-size:14px;font-weight:600;padding:6px 14px}
+section{scroll-margin-top:130px;margin-top:28px}
+h2{font:400 34px/1 "Bebas Neue",Impact,sans-serif;color:var(--yellow);margin-bottom:10px}
+ol{list-style:none}
+li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:8px}
+li:first-child{border-color:var(--yellow)}
+.n{font:400 24px/1.1 "Bebas Neue",Impact,sans-serif;color:var(--gold);min-width:18px}
+.name{font-weight:800}
+.meta{color:var(--mute);font-size:14px}
+.tip{color:var(--cream);font-size:14px;border-left:3px solid var(--gold);padding-left:10px;margin:10px 0}
+.vid{color:var(--yellow);font-size:14px;font-weight:600}
+.empty{color:var(--mute);margin-top:28px}
+.ask{margin-top:36px;background:var(--yellow);color:var(--bg);border-radius:16px;padding:18px}
+.ask b{font:400 28px/1 "Bebas Neue",Impact,sans-serif;display:block;margin-bottom:6px}
+.ask a{color:var(--bg);font-weight:800}
+footer{color:var(--mute);font-size:13px;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="kicker">Noice Flix · In India from 17 Dec</div>
+    <h1>Avengers: Doomsday<br><span>Best screen in your city</span></h1>
+    <p>My picks, city by city. <span id="count"></span></p>
+  </header>
+  <div class="search">
+    <input id="q" type="search" placeholder="Search your city, area or cinema" aria-label="Search your city, area or cinema" autocomplete="off">
+    <nav class="chips" id="chips" aria-label="Cities"></nav>
+  </div>
+  <main id="list"><p class="empty">Loading cities…</p></main>
+  <p class="empty" id="none" hidden>Not on the list yet. Comment your city on the video and I'll try to add it.</p>
+  <div class="ask">
+    <b>City missing?</b>
+    Comment or DM me on <a href="https://www.instagram.com/noice_flix/">Instagram</a>, or comment on <a href="https://www.youtube.com/channel/UC9Ih4UZ-f3u4zmWxYCjHZwA">YouTube</a>.
+  </div>
+  <footer>These are personal picks, not an official ranking, and I haven't visited every hall. Shows, formats and prices change, so check your booking app before you pay. Not affiliated with Marvel or any cinema chain.</footer>
+</div>
+<script>
+const $ = s => document.querySelector(s);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; };
+const slug = s => s.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+
+function parse(txt) {
+  const cities = [];
+  let c;
+  for (const raw of txt.split('\n')) {
+    const line = raw.trim();
+    if (!line || line.startsWith('#')) continue;
+    if (line.startsWith('==')) { c = { name: line.slice(2).trim(), halls: [], tips: [], video: '' }; cities.push(c); }
+    else if (!c) continue;
+    else if (line.startsWith('>')) c.tips.push(line.slice(1).trim());
+    else if (line.toLowerCase().startsWith('video:')) c.video = line.slice(6).trim();
+    else { const [name, area = '', note = ''] = line.split('|').map(x => x.trim()); c.halls.push({ name, area, note }); }
+  }
+  return cities;
+}
+
+function render(cities) {
+  const list = $('#list');
+  list.textContent = '';
+  for (const c of cities) {
+    const id = slug(c.name);
+    const chip = el('a', '', c.name); chip.href = '#' + id; chip.dataset.id = id; $('#chips').append(chip);
+    const s = el('section'); s.id = id;
+    s.dataset.text = [c.name, ...c.halls.map(h => `${h.name} ${h.area} ${h.note}`)].join(' ').toLowerCase();
+    s.append(el('h2', '', c.name));
+    const ol = el('ol');
+    c.halls.forEach((h, i) => {
+      const li = el('li'), body = el('div');
+      body.append(el('div', 'name', h.name));
+      const meta = [h.area, h.note].filter(Boolean).join(' · ');
+      if (meta) body.append(el('div', 'meta', meta));
+      li.append(el('span', 'n', String(i + 1)), body);
+      ol.append(li);
+    });
+    s.append(ol);
+    c.tips.forEach(t => s.append(el('p', 'tip', t)));
+    if (/^https:\/\//.test(c.video)) { const a = el('a', 'vid', `Watch the ${c.name} video →`); a.href = c.video; s.append(a); }
+    list.append(s);
+  }
+  $('#count').textContent = `${cities.length} cities so far.`;
+  if (location.hash) document.getElementById(location.hash.slice(1))?.scrollIntoView();
+}
+
+$('#q').addEventListener('input', e => {
+  const q = e.target.value.trim().toLowerCase();
+  let shown = 0;
+  document.querySelectorAll('section').forEach(s => {
+    const hit = s.dataset.text.includes(q);
+    s.hidden = !hit; shown += hit;
+    const chip = document.querySelector(`.chips a[data-id="${s.id}"]`);
+    if (chip) chip.hidden = !hit;
+  });
+  $('#none').hidden = shown > 0;
+});
+
+fetch('cities.txt', { cache: 'no-cache' })
+  .then(r => { if (!r.ok) throw 0; return r.text(); })
+  .then(t => render(parse(t)))
+  .catch(() => { $('#list').textContent = 'Could not load the city list. Please refresh.'; });
+</script>
+</body>
+</html>

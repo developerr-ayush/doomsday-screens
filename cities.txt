@@ -1,0 +1,100 @@
+# HOW TO ADD A CITY
+# Copy this block to the end of the file, remove the # signs and fill it in.
+#
+# == City name
+# Cinema name | Area | Short note
+# Cinema name | Area |
+# > One line of advice for this city (optional)
+# video: https://youtu.be/xxxx (optional)
+#
+# The first cinema in a city is shown as your top pick.
+
+== Mumbai
+PXL, Oberoi Mall | Goregaon | My first choice
+PXL, Market City | Kurla | Second choice
+Lower Parel | Lower Parel | If you can't get the first two
+video: https://youtu.be/jhQtafICUqU
+
+== Navi Mumbai
+Cinepolis Nexus Seawoods | Seawoods | English 2D; I'd skip 4DX here
+INOX Palm Beach Galleria | Vashi |
+PVR Panvel | Panvel |
+Cinepolis Aurum | Ghansoli |
+video: https://youtu.be/zXDtqArrGVk
+
+== Delhi NCR
+PVR PXL: Cinemagic | Pitampura | PXL
+PVR PXL: Mall of India | Noida | PXL
+PVR PXL: Gaur City | Greater Noida | PXL
+PVR PXL: Pacific Mall | Faridabad | PXL
+PVR ICE: Promenade | Vasant Kunj | ICE
+PVR ICE: Ambience | Gurugram | ICE
+INOX Nehru Place (Laserplex) | Nehru Place | Laser; not the Paras IMAX
+> PXL first, then ICE or the Laserplex. IMAX screens are not showing Doomsday in week one. (Listings read 25 Nov)
+video: https://youtu.be/TXEah2xs1_c
+
+== Bengaluru
+AMB Cinemas Kapali | | My go-to
+PVR Orion | | PXL
+PVR Forum | Kanakapura | PXL
+PVR Bhartiya | | PXL
+video: https://youtu.be/Yx994HXINTk
+
+== Hyderabad
+Allu Cinemas Dolby Cinema | Kokapet | Dolby Cinema
+Prasads PCX | | Check your show actually says PCX
+PVR Inorbit PXL | | Backup
+PVR Lakeshore PXL | | Backup
+video: https://youtu.be/h7kXx_RNnJk
+
+== Pune
+City Pride Dolby Cinema | | Dolby Cinema
+E-Square EPIQ | | EPIQ
+PVR Grand Highstreet PXL | | PXL
+video: https://youtu.be/R0K-kC-ZbWQ
+
+== Kolkata
+PVR Mani Square PXL | | My clear pick
+Cinepolis Lake Mall | | Backup
+INOX South City | | Backup
+video: https://youtu.be/BtOUWAoWt9M
+
+== Ahmedabad
+Cinepolis Kankubag | Vastral | 4K laser, Dolby 7.1
+INOX R World | |
+PVR Acropolis | | 4DX
+video: https://youtu.be/kqx4Opb8ULI
+
+== Lucknow
+PVR Superplex Lulu PXL | | My top pick
+Novelty | Aliganj | 4K laser, Dolby Atmos
+INOX Phoenix Palassio | | 2D
+video: https://youtu.be/oozyHuhHN1s
+
+== Indore
+INOX Phoenix Citadel | | Laser, Infinity Vision
+PVR Treasure Island | | 4DX
+Miraj Velocity III | | Recliners, 3D
+video: https://youtu.be/JvAeYw7nJ1M
+
+== Chandigarh & Mohali
+PVR CP67 PXL | Mohali | PXL
+Cinepolis Bestech Square | | Recliners
+PVR Elante | |
+video: https://youtu.be/A2mqlvc5Lfg
+
+== Jaipur
+Cinepolis Jewel of India | | 3D
+INOX Sunny Trade Center | Mansarovar | 3D
+PVR Mall of Jaipur | Vaishali Nagar | 4DX 3D
+INOX JTM Mall | Malviya Nagar | Laser
+Miraj, Entertainment Paradise | | Atmos shows
+INOX Amrapali Circle | | Infinity Vision 2D
+> No hall clearly stands out in Jaipur, so book the one closest to you. (Listings read 7 Dec)
+video: https://youtu.be/bqqlL0lD2gY
+
+== Vizag
+AAA Cinemas (LED screen) | Kailasapuram | Try for the LED screen, around row 4 or 5
+Sri Melody | Jagadamba Junction | 2D
+> Infinity Vision in Vizag is listed as 2D only. Check that your cinema has opened Doomsday shows. (Read 7 Dec)
+video: https://youtu.be/0r81M86LJrw
