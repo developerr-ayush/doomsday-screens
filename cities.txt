@@ -387,3 +387,8 @@ listing: 12 Dec
 SSR Rupasi Cinema | |
 > This was the only Agartala cinema listed.
 listing: 12 Dec
+
+== Belagavi
+INOX Camp Road | Belgaum Camp |
+> This was the only Belagavi cinema listed.
+listing: 12 Dec
