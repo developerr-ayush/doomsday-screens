@@ -172,3 +172,36 @@ PVR Magneto The Mall |  | Infinity Vision 3D
 PVR City Center Mall |  | 3D
 listing: 12 Dec
 
+== Coimbatore
+PVR Brookefields Mall | Krishnaswamy Road | Infinity Vision 3D, PXL on some shows
+Broadway Cinemas | Avinashi Road | EPIQ 2D / Infinity Vision 2D
+Karpagam Grandplex | Sundarapuram | EPIQ Luxon LED; check which screen Doomsday is on
+> Broadway and Karpagam listings come from third-party trackers, so check your booking app.
+listing: 12 Dec
+
+== Cuttack
+INOX SGBL Square Mall | Town Hall Road | 3D
+INOX Symphony Mall | Bhubaneswar, about 20 km | Infinity Vision 3D
+Cinepolis Nexus Esplanade | Bhubaneswar, about 24 km | Infinity Vision 3D on some shows
+listing: 12 Dec
+
+== Latur
+New Ram Chitra Mandir | | 3D
+listing: 12 Dec
+
+== Nanded
+PVR Treasure Bazaar Mall | Vasarani | 3D
+> This was the only Nanded cinema listed.
+listing: 12 Dec
+
+== Moradabad
+Wave Cinemas | Ram Ganga Vihar | Infinity Vision 3D on some shows
+MovieTime Miglani Cinemas | Gandhi Nagar | 3D; laser and Dolby 7.1 on most shows
+PVR Parshvanath Mall | Kanth Road | 3D
+listing: 12 Dec
+
+== Thrissur
+INOX Sobha City Mall | Puzhakkal | Infinity Vision 3D
+Surabhi Movies | Chalakudy, about 29 km | Infinity Vision 3D, 4K RGB laser
+Magic Frames Cinemas | Choondal, about 23 km | Infinity Vision 3D
+listing: 12 Dec
