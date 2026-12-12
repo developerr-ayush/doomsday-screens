@@ -392,3 +392,16 @@ listing: 12 Dec
 INOX Camp Road | Belgaum Camp |
 > This was the only Belagavi cinema listed.
 listing: 12 Dec
+
+== Ratlam
+Devgn CineX, Anand Big Mall | |
+> This was the only Ratlam cinema with Doomsday listed.
+listing: 12 Dec
+
+== Korba
+Connplex Smart Cinemas, The Palm Mall | Transport Nagar | Dolby Atmos 7.1
+Cinemood Multiplex | TP Nagar | Dolby Atmos
+Chitra Cinema | Power House Road |
+Niharika Cinema | Kosabadi | Dolby 7.1
+> Doomsday booking is not listed for Korba yet. Ask your cinema before you plan.
+listing: 12 Dec
