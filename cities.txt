@@ -6,6 +6,7 @@
 # Cinema name | Area |
 # > One line of advice for this city (optional)
 # video: https://youtu.be/xxxx (optional)
+# listing: 12 Dec   (only if it is NOT your own pick; shows a label)
 #
 # The first cinema in a city is shown as your top pick.
 
@@ -98,3 +99,76 @@ AAA Cinemas (LED screen) | Kailasapuram | Try for the LED screen, around row 4 o
 Sri Melody | Jagadamba Junction | 2D
 > Infinity Vision in Vizag is listed as 2D only. Check that your cinema has opened Doomsday shows. (Read 7 Dec)
 video: https://youtu.be/0r81M86LJrw
+
+== Nagpur
+Cinepolis VR Nagpur Mall | Rambagh Road | Infinity Vision 3D
+MovieMax Eternity |  | 3D with Dolby 7.1
+INOX Jaswant Tuli Mall | Kamptee Road | 3D
+listing: 12 Dec
+
+== Ludhiana
+Wave One Movies | Ferozepur Road | 4K laser and Infinity Vision 3D
+PVR Avon City Mall | Gurdev Nagar | Infinity Vision 3D
+Cinepolis Nexus MBD |  | 4K laser 3D
+listing: 12 Dec
+
+== Amritsar
+PVR SCT City Centre | City Centre | Infinity Vision
+Cinepolis Nexus | GT Road | Infinity Vision and recliners
+INOX VR Ambarsar | Circular Road | 3D
+listing: 12 Dec
+
+== Jalandhar
+PVR Curo | 66 Feet Road | Infinity Vision incl. 3D
+PVR MBD Neopolis Mall | Jalandhar Cantt | Infinity Vision incl. 3D
+INOX Reliance Mall | Chotti Baradari | Infinity Vision 3D
+listing: 12 Dec
+
+== Agra
+Meher Theatre | Baluganj | Infinity Vision with 4K laser and Dolby 7.1
+Cineworld Paras Pearls Mall |  | 4K laser Atmos 3D on selected shows
+Sanjay Talkies | Civil Lines | Infinity Vision
+listing: 12 Dec
+
+== Bhopal
+Cinepolis Aashima Mall | Bawadiya Kalan | Infinity Vision 3D on selected shows
+PVR Aura Mall | Shahpura | Infinity Vision 3D
+Cinepolis Bansal Plaza |  | Laser with Dolby 7.1
+listing: 12 Dec
+
+== Surat
+PVR Rahul Raj Mall | Dumas Road | 4DX 3D and Infinity Vision
+INOX Raj Imperial | Varachha Road | Infinity Vision 2D and 3D
+Rajhans Flamingo | Katargam | Dolby Atmos
+listing: 12 Dec
+
+== Chennai
+Casino Cinemas | Mount Road | RGB laser with Atmos and Infinity Vision 3D
+PVR Sathyam | Royapettah | Infinity Vision 3D
+Kamala Cinemas | Vadapalani | 4K RGB laser and Infinity Vision 3D
+listing: 12 Dec
+
+== Patna
+Cinepolis Darp The Mall | Fraser Road | Laser and Infinity Vision 3D
+Cinepolis Gravity Mall |  | Laser and Infinity Vision 2D/3D
+INOX City Centre Mall | Lodipur | Infinity Vision 3D
+listing: 12 Dec
+
+== Gwalior
+INOX DB Mall | Race Course Road | 3D
+PVR Keshar Towers | Race Course Road | 3D
+Fun Cinema DD City Mall |  | 3D
+listing: 12 Dec
+
+== Dehradun
+PVR Centrio | Unison Mall | 4DX 3D and Infinity Vision
+PVR Mall of Dehradun |  | Infinity Vision 3D
+Silvercity | Parsvnath Eleganza Mall | 2K Dolby 3D
+listing: 12 Dec
+
+== Raipur (Chhattisgarh)
+PVR Zora The Mall |  | 4K laser with Atmos and Infinity Vision 3D
+PVR Magneto The Mall |  | Infinity Vision 3D
+PVR City Center Mall |  | 3D
+listing: 12 Dec
+
