@@ -431,3 +431,23 @@ PVR The Capital Mall | Nalasopara |
 Miraj Funfiesta | Nalasopara |
 > I found no Doomsday booking in Boisar itself. Check Gold Cinema, or go to Nalasopara.
 listing: 13 Dec
+
+== Haldwani
+Laxmi Cineplex | Rampur Road | Doomsday not seen in its listing yet
+Wave Cinemas | Rudrapur, about 30 km |
+Movietime Cinemas, Gaba Chowk | Rudrapur, about 34 km |
+> I found no Doomsday booking in Haldwani itself. Ask Laxmi Cineplex, or go to Rudrapur.
+listing: 14 Dec
+
+== Vasai
+PVR The Capital Mall | Nalasopara |
+Miraj Funfiesta | Nalasopara |
+MovieMax Mira Road | Mira Road |
+Maxus Cinemas | Bhayandar |
+> I found no Doomsday booking in Vasai itself; these are the nearby options.
+listing: 14 Dec
+
+== Hapur
+Devgn CineX (formerly NY) | |
+> This was the only Hapur cinema listed.
+listing: 14 Dec
