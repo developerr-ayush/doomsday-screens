@@ -451,3 +451,13 @@ listing: 14 Dec
 Devgn CineX (formerly NY) | |
 > This was the only Hapur cinema listed.
 listing: 14 Dec
+
+== Panvel
+Miraj Cineraj | | Newly renovated
+PVR Panvel | | Check booking; not seen in today's listing
+listing: 17 Dec
+
+== Jalgaon
+PVR Utsav Kirti Mall | Navi Peth |
+> This was the only Jalgaon cinema listed.
+listing: 17 Dec
